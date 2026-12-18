@@ -1,0 +1,9 @@
+.dart_tool/
+.idea/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+node_modules/
+server/uploads/*
+!server/uploads/.gitkeep
